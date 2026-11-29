@@ -1,3 +1,32 @@
 <resources>
     <string name="app_name">Znap</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_rationale">Znap needs camera access (and storage access on older Android versions) to capture and save photos to your gallery.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="capture_photo">Capture photo</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="flash_off">Flash Off</string>
+    <string name="flash_auto">Flash Auto</string>
+    <string name="flash_on">Flash On</string>
+    <string name="photo_saved">Photo saved to gallery</string>
+    <string name="capture_failed">Capture failed: %1$s</string>
+    <string name="camera_unavailable">Camera unavailable: %1$s</string>
+
+    <string name="mode_off">OFF</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_hdr">HDR</string>
+    <string name="mode_dct">DCT</string>
+    <string name="mode_depth">DEPTH</string>
+    <string name="mode_deblur">DEBLUR</string>
+    <string name="keep_phone_steady">Keep your phone steady</string>
+    <string name="dlss_queued_toast">%1$s processing in background…</string>
+    <string name="dlss_channel_name">Znap Photo Processing</string>
+    <string name="dlss_channel_description">Shows real-time progress while processing photos</string>
+    <string name="dlss_notif_preparing">Processing %1$s…</string>
+    <string name="dlss_notif_processing">%1$s • %2$d%% • %3$.1fs</string>
+    <string name="dlss_notif_saving">Saving photo…</string>
+    <string name="dlss_notif_done_title">Photo Ready • %1$s</string>
+    <string name="dlss_notif_done_text">Saved in %1$.1fs • Tap to view</string>
+    <string name="dlss_notif_fallback_text">Saved original photo (processing failed)</string>
 </resources>
